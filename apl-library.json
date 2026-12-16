@@ -1,0 +1,20 @@
+{
+  "name": "relationalai_predictive",
+  "package": "relationalai-predictive",
+  "version": "1.0.0",
+  "title": "مكتبة relationalai_predictive للغة APL",
+  "description": "مكتبة relationalai_predictive للغة APL. كلمات عربية للغة APL تلف حزمة relationalai_predictive.",
+  "entry": "relationalai_predictive_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "relationalai-predictive"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "relationalai_predictive"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-relationalai_predictive"
+}
