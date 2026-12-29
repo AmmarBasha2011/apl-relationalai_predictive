@@ -1,3 +1,5 @@
+Last updated: 2026-12-16
+
 # مكتبة relationalai_predictive للغة APL
 
 مكتبة relationalai_predictive للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `relationalai_predictive`.
